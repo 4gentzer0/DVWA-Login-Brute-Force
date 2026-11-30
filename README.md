@@ -1,8 +1,8 @@
-DVWA Login Brute Force with CSRF
+DVWA Login Brute Force with CSRF:
 
 A Python 3 proof of concept for testing login security in Damn Vulnerable Web Application (DVWA).
 
-Features
+Features:
 
 Retrieves the DVWA login CSRF token
 
@@ -12,7 +12,7 @@ Uses configurable username and password wordlists
 
 Checks login responses
 
-Requirements
+Requirements:
 
 Python 3
 
@@ -22,7 +22,7 @@ BeautifulSoup 4
 
 DVWA lab environment
 
-Usage
+Usage:
 
 Configure the target URL and wordlist paths in the script.
 
@@ -30,7 +30,7 @@ Run:
 
 python3 dvwa_login_bruteforce_csrf.py
 
-Disclaimer
+Disclaimer!:
 
 For authorized testing in DVWA or other environments where you have explicit permission. Do not use against systems without authorization.
 
