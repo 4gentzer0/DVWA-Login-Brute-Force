@@ -7,7 +7,7 @@ import sys
 from bs4 import BeautifulSoup
 
 # Variables
-target = 'http://www.dvwa.local:42001'
+target = 'http://www.dvwa.local:42001' ###change this####
 user_list = '/usr/share/wordlists/metasploit/http_default_users.txt'
 pass_list = '/usr/share/wordlists/metasploit/http_default_pass.txt'
 
